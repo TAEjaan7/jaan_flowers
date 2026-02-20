@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Doodle Flowers</title>
+
+<style>
+body{
+    background:white;
+    font-family:'Poppins',sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:30px;
+    width:320px;
+}
+
+.card{
+    text-align:center;
+}
+
+.flower{
+    font-size:50px;
+}
+
+button{
+    margin-top:10px;
+    padding:8px 16px;
+    border:2px solid black;
+    background:white;
+    color:black;
+    border-radius:10px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="grid">
+
+<div class="card">
+  <div class="flower">🌹</div>
+  <button onclick="go('our friendship is like water droplets and rose where it lookss tooo perfect and beautiful even though it only stays for sometime!! ❤️')">Rose</button>
+</div>
+
+<div class="card">
+  <div class="flower">🌷</div>
+  <button onclick="go('There are 78 species of tulips like that in 8.3 billion people you-re my only spl one!!!🌸')">Tulip</button>
+</div>
+
+<div class="card">
+  <div class="flower">🌸</div>
+  <button onclick="go('like a cherry blossom your my only rare azhagiii!! ✨')">Cherry Blossom</button>
+</div>
+
+<div class="card">
+  <div class="flower">🌼</div>
+  <button onclick="go('like Daisy','Nee..en..Pure soul frnd!! 🌼')">Daisy</button>
+</div>
+
+</div>
+
+<script>
+function go(flower,msg){
+    window.location.href =
+    "message.html?flower="+encodeURIComponent(flower)+
+    "&msg="+encodeURIComponent(msg);
+}
+</script>
+
+</body>
+</html>

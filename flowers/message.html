@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Flower Message</title>
+
+<style>
+body{
+    background:white;
+    font-family:'Poppins',sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    text-align:center;
+}
+
+.box{
+    padding:30px;
+}
+
+h1{
+    font-size:32px;
+}
+
+p{
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+    <h1 id="flower"></h1>
+    <p id="message"></p>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+document.getElementById("flower").innerText = params.get("flower");
+document.getElementById("message").innerText = params.get("msg");
+</script>
+
+</body>
+</html>
